@@ -9,45 +9,45 @@ buildFuture = false
 pygmentsUseClasses = true
 
 [pagination]
-  pagerSize = 10
+pagerSize = 10
 
 [minify]
-  disableXML = true
-  minifyOutput = true
+disableXML = true
+minifyOutput = true
 
 [params]
-  env = "production"
-  description = "A basic way for me to write down my thoughts."
-  defaultTheme = "auto"        # auto | light | dark
-  ShowReadingTime = true
-  ShowShareButtons = false
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowToc = true
-  TocOpen = false
+env = "production"
+description = "A basic way for me to write down my thoughts."
+defaultTheme = "auto"                                         # auto | light | dark
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowToc = true
+TocOpen = false
 
-  [params.homeInfoParams]
-    Title = "Hey, I'm Curt 👋"
-    Content = "A basic way for me to write down my thoughts. Mostly notes from reinventing wheels for fun."
+[params.homeInfoParams]
+Title = "You've stumbled into Curt's blog"
+Content = "A basic way for me to write down my thoughts. Mostly notes from reinventing wheels for fun."
 
-  [[params.socialIcons]]
-    name = "github"
-    url = "https://github.com/"
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/truc4"
 
 [menu]
-  [[menu.main]]
-    identifier = "posts"
-    name = "Posts"
-    url = "/posts/"
-    weight = 10
-  [[menu.main]]
-    identifier = "tags"
-    name = "Tags"
-    url = "/tags/"
-    weight = 20
+[[menu.main]]
+identifier = "posts"
+name = "Posts"
+url = "/posts/"
+weight = 10
+[[menu.main]]
+identifier = "tags"
+name = "Tags"
+url = "/tags/"
+weight = 20
 
 [markup.highlight]
-  noClasses = false
-  codeFences = true
-  guessSyntax = true
+noClasses = false
+codeFences = true
+guessSyntax = true
