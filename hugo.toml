@@ -1,0 +1,53 @@
+baseURL = "https://truc4.github.io/blog/"
+locale = "en-us"
+title = "Curt's Blog"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+pygmentsUseClasses = true
+
+[pagination]
+  pagerSize = 10
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[params]
+  env = "production"
+  description = "A basic way for me to write down my thoughts."
+  defaultTheme = "auto"        # auto | light | dark
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "Hey, I'm Curt 👋"
+    Content = "A basic way for me to write down my thoughts. Mostly notes from reinventing wheels for fun."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+
+[markup.highlight]
+  noClasses = false
+  codeFences = true
+  guessSyntax = true
